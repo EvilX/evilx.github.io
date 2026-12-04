@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EvilX — projects</title>
-<meta name="description" content="Open-source desktop software by EvilX: GeoPhotoLibrary, a photo catalog with a map, GNOME Shell extensions Auto PiP Manager and GOCR, and Windows tray utilities WMover and Tiny Desktop Indicator.">
+<meta name="description" content="Open-source desktop software by EvilX: GeoPhotoLibrary, a photo catalog with a map, FFPiP, a macOS menu bar utility for Firefox Picture-in-Picture, GNOME Shell extensions Auto PiP Manager and GOCR, and Windows tray utilities WMover and Tiny Desktop Indicator.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://evilx.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f6bff'/%3E%3Cpath d='M10 9h12v3h-8.5v2.5H21v3h-7.5V20H22v3H10z' fill='white'/%3E%3C/svg%3E">
 <meta property="og:title" content="EvilX — projects">
-<meta property="og:description" content="GeoPhotoLibrary, Auto PiP Manager, GOCR, WMover, Tiny Desktop Indicator — open-source desktop software.">
+<meta property="og:description" content="GeoPhotoLibrary, FFPiP, Auto PiP Manager, GOCR, WMover, Tiny Desktop Indicator — open-source desktop software.">
 <meta property="og:image" content="https://evilx.github.io/img/geo-photo-library.jpg">
 <style>
 :root {
@@ -166,6 +166,18 @@ h1 span { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -w
 .tdi-num.cur { outline: 2px solid var(--accent); outline-offset: 3px; }
 .tdi-clock { text-align: right; line-height: 1.2; font-size: 11px; }
 .tdi-hint { text-align: center; font-size: 13px; color: var(--muted); }
+.ff-pip {
+  position: absolute; right: 12px; bottom: 12px; width: 36%; aspect-ratio: 16 / 9; border-radius: 8px;
+  background: #14161d; box-shadow: 0 6px 18px rgba(0, 0, 0, .35); display: grid; place-items: center;
+}
+.ff-pip::before { content: ""; border-left: 14px solid rgba(255, 255, 255, .85); border-top: 9px solid transparent; border-bottom: 9px solid transparent; margin-left: 4px; }
+.ff-menu { position: absolute; left: 0; right: 0; top: 0; height: 14px; background: color-mix(in srgb, var(--surface) 70%, transparent); }
+.ff-tab {
+  position: absolute; left: 0; top: 40%; width: 16px; height: 46px; border-radius: 0 9px 9px 0;
+  background: rgba(255, 255, 255, .6); box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+  display: grid; place-items: center; color: #1c1d21; font-size: 13px; font-weight: 700; line-height: 1;
+}
+.ff-hint { margin-top: 18px; }
 kbd {
   font: 600 12px/1 inherit; font-family: inherit; color: var(--text); background: var(--surface);
   border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 4px 7px;
@@ -235,6 +247,34 @@ footer a { color: var(--muted); }
         </div>
       </div>
       <div class="shot"><img src="img/geo-photo-library.jpg" alt="GeoPhotoLibrary" width="1200" height="852" loading="lazy"></div>
+    </article>
+
+    <article class="card">
+      <div class="body">
+        <div class="head">
+          <img class="icon" src="img/ffpip.png" alt="" width="52" height="52">
+          <div><h3>FFPiP</h3><div class="kind" data-i18n="ff.kind">Menu bar utility for macOS</div></div>
+        </div>
+        <p data-i18n="ff.text">Makes Firefox's Picture-in-Picture window behave like the system one in Safari. No browser extension needed.</p>
+        <ul>
+          <li data-i18n="ff.f1">Snaps the PiP window to the nearest screen corner, or the one you throw it towards</li>
+          <li data-i18n="ff.f2">Drag it past the screen edge to stash it; a pull tab brings it back</li>
+          <li data-i18n="ff.f3">Adjustable margin, works across displays, respects the Dock and the menu bar</li>
+        </ul>
+        <div class="tags"><span>macOS 13+</span><span>Swift</span></div>
+        <div class="links">
+          <a class="btn primary" href="https://github.com/EvilX/ffPinP/releases/latest" data-i18n="download">Download</a>
+          <a class="btn" href="https://github.com/EvilX/ffPinP">GitHub</a>
+        </div>
+      </div>
+      <div class="shot">
+        <div class="wm-shot" aria-hidden="true">
+          <div class="wm-demo">
+            <div class="wm-screen"><div class="ff-menu"></div><div class="ff-tab">›</div><div class="ff-pip"></div></div>
+            <div class="tdi-hint ff-hint" data-i18n="ff.hint">Release the window — it snaps to the corner</div>
+          </div>
+        </div>
+      </div>
     </article>
     </div>
   </section>
@@ -378,7 +418,13 @@ var T = {
     'gpl.f2': 'JPEG, HEIC и DNG, быстрое повторное сканирование',
     'gpl.f4': 'Видео (MP4, MOV, MKV и другие) с кадром-миниатюрой и длительностью',
     'gpl.f3': 'Нативный SwiftUI на macOS, GTK 4 на Linux и Windows',
-    more: 'Подробнее', install: 'Установить',
+    more: 'Подробнее', install: 'Установить', download: 'Скачать',
+    'ff.kind': 'Утилита в строке меню для macOS',
+    'ff.text': 'Окно «Картинка в картинке» Firefox ведёт себя как системное в Safari. Расширение для браузера не нужно.',
+    'ff.f1': 'Окно PiP прилипает к ближайшему углу экрана или к тому, в сторону которого его бросили',
+    'ff.f2': 'Утащите окно за край экрана — оно спрячется, а язычок вернёт его обратно',
+    'ff.f3': 'Настраиваемый отступ, работа с несколькими дисплеями, учитывает Dock и строку меню',
+    'ff.hint': 'Отпустите окно — оно прилипнет к углу',
     'ext.kind': 'Расширение GNOME Shell',
     'pip.text': 'Управляет окнами «Картинка в картинке» Firefox и браузеров на Chromium — как в macOS.',
     'pip.f1': 'Окна PiP поверх остальных и на всех рабочих столах',
@@ -417,7 +463,13 @@ var T = {
     'gpl.f2': 'JPEG, HEIC και DNG, γρήγορη σταδιακή σάρωση',
     'gpl.f4': 'Βίντεο (MP4, MOV, MKV και άλλα) με καρέ προεπισκόπησης και διάρκεια',
     'gpl.f3': 'Εγγενές SwiftUI στο macOS, GTK 4 σε Linux και Windows',
-    more: 'Περισσότερα', install: 'Εγκατάσταση',
+    more: 'Περισσότερα', install: 'Εγκατάσταση', download: 'Λήψη',
+    'ff.kind': 'Βοηθητικό πρόγραμμα γραμμής μενού για macOS',
+    'ff.text': 'Κάνει το παράθυρο Picture-in-Picture του Firefox να συμπεριφέρεται όπως το παράθυρο του συστήματος στο Safari. Δεν χρειάζεται επέκταση φυλλομετρητή.',
+    'ff.f1': 'Το παράθυρο PiP κολλά στην πλησιέστερη γωνία της οθόνης ή σε εκείνη προς την οποία το πετάτε',
+    'ff.f2': 'Σύρετέ το πέρα από την άκρη της οθόνης για να κρυφτεί· μια γλωττίδα το επαναφέρει',
+    'ff.f3': 'Ρυθμιζόμενο περιθώριο, πολλές οθόνες, σέβεται το Dock και τη γραμμή μενού',
+    'ff.hint': 'Αφήστε το παράθυρο — κολλά στη γωνία',
     'ext.kind': 'Επέκταση GNOME Shell',
     'pip.text': 'Διαχειρίζεται τα παράθυρα Picture-in-Picture του Firefox και των φυλλομετρητών Chromium, όπως στο macOS.',
     'pip.f1': 'Τα παράθυρα PiP πάνω από τα άλλα και σε κάθε χώρο εργασίας',
