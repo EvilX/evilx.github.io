@@ -22,12 +22,13 @@ jobs:
       - uses: actions/checkout@v7
 
       # На сайт — только файлы страницы, без README и служебных каталогов;
-      # google*.html — подтверждение владения сайтом для Google Search Console.
+      # google*.html — подтверждение владения сайтом для Google Search Console;
+      # geo-photo-library/ и 404.html — переадресация со старого адреса сайта GeoPhotoLibrary.
       # Дата в sitemap.xml — день публикации.
       - name: Сборка сайта
         run: |
           mkdir _site
-          cp -r index.html robots.txt img .nojekyll google*.html _site/
+          cp -r index.html 404.html robots.txt img geo-photo-library .nojekyll google*.html _site/
           sed "s|<lastmod>[^<]*</lastmod>|<lastmod>$(date -u +%F)</lastmod>|" sitemap.xml > _site/sitemap.xml
 
       - uses: actions/configure-pages@v6

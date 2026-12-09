@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<meta name="robots" content="noindex">
+<script>
+// Старый адрес сайта GeoPhotoLibrary: переадресация на новый с тем же путём
+var p = location.pathname;
+if (p.indexOf('/geo-photo-library/') === 0 || p === '/geo-photo-library')
+  location.replace('/GeoPhotoLibrary/' + p.slice('/geo-photo-library/'.length) + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>Page not found. <a href="/">evilx.github.io</a></p>
+</body>
+</html>
