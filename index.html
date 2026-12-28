@@ -10,12 +10,12 @@
   gtag('js', new Date());
 </script>
 <title>EvilX — projects</title>
-<meta name="description" content="Open-source desktop software by EvilX: GeoPhotoLibrary, a photo catalog with a map, URL Router, a Linux app that opens each link in the right browser, FFPiP, a macOS menu bar utility for Firefox Picture-in-Picture, GNOME Shell extensions Auto PiP Manager and GOCR, and Windows tray utilities WMover and Tiny Desktop Indicator.">
+<meta name="description" content="Open-source desktop software by EvilX: GeoPhotoLibrary, a photo catalog with a map, URL Router, a Linux app that opens each link in the right browser, GoWeather, a weather app for GNOME, FFPiP, a macOS menu bar utility for Firefox Picture-in-Picture, GNOME Shell extensions Auto PiP Manager and GOCR, and Windows tray utilities WMover and Tiny Desktop Indicator.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://evilx.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f6bff'/%3E%3Cpath d='M10 9h12v3h-8.5v2.5H21v3h-7.5V20H22v3H10z' fill='white'/%3E%3C/svg%3E">
 <meta property="og:title" content="EvilX — projects">
-<meta property="og:description" content="GeoPhotoLibrary, URL Router, FFPiP, Auto PiP Manager, GOCR, WMover, Tiny Desktop Indicator — open-source desktop software.">
+<meta property="og:description" content="GeoPhotoLibrary, URL Router, GoWeather, FFPiP, Auto PiP Manager, GOCR, WMover, Tiny Desktop Indicator — open-source desktop software.">
 <meta property="og:image" content="https://evilx.github.io/img/geo-photo-library.jpg">
 <style>
 :root {
@@ -279,6 +279,27 @@ footer a { color: var(--muted); }
     <article class="card">
       <div class="body">
         <div class="head">
+          <img class="icon" src="img/goweather.svg" alt="" width="52" height="52">
+          <div><h3>GoWeather</h3><div class="kind" data-i18n="gw.kind">Weather for GNOME</div></div>
+        </div>
+        <p data-i18n="gw.text">Keeps the temperature in the GNOME top bar. Click a location, and a window opens where it rains, snows or clears up just as it does there.</p>
+        <ul>
+          <li data-i18n="gw.f1">Up to 12 locations in the top bar menu</li>
+          <li data-i18n="gw.f2">The next 24 hours and 10 days, the sun, the moon and its phase</li>
+          <li data-i18n="gw.f3">Shows the last known weather when there is no network</li>
+        </ul>
+        <div class="tags"><span>Linux</span><span>GNOME 50+</span><span>Rust</span><span>GTK 4</span></div>
+        <div class="links">
+          <a class="btn primary" href="/goweather/" data-i18n="more">Learn more</a>
+          <a class="btn" href="https://github.com/EvilX/goweather">GitHub</a>
+        </div>
+      </div>
+      <div class="shot"><img src="img/goweather.jpg" alt="GoWeather" width="1200" height="852" loading="lazy"></div>
+    </article>
+
+    <article class="card">
+      <div class="body">
+        <div class="head">
           <img class="icon" src="img/ffpip.png" alt="" width="52" height="52">
           <div><h3>FFPiP</h3><div class="kind" data-i18n="ff.kind">Menu bar utility for macOS</div></div>
         </div>
@@ -450,6 +471,11 @@ var T = {
     'ur.f1': 'Правила по сайту, поддомену, разделу сайта или регулярному выражению',
     'ur.f2': 'Свои команды запуска: отдельный профиль или приватное окно',
     'ur.f3': 'Значок в верхней панели запускает любой из браузеров',
+    'gw.kind': 'Погода для GNOME',
+    'gw.text': 'Показывает температуру в верхней панели GNOME. Нажмите на местоположение, и откроется окно, где идёт дождь, падает снег или проясняется — так же, как там.',
+    'gw.f1': 'До 12 местоположений в меню верхней панели',
+    'gw.f2': 'Ближайшие 24 часа и 10 дней, солнце, луна и её фаза',
+    'gw.f3': 'Без сети показывает последние известные данные',
     more: 'Подробнее', install: 'Установить', download: 'Скачать',
     'ff.kind': 'Утилита в строке меню для macOS',
     'ff.text': 'Окно «Картинка в картинке» Firefox ведёт себя как системное в Safari. Расширение для браузера не нужно.',
@@ -500,6 +526,11 @@ var T = {
     'ur.f1': 'Κανόνες ανά ιστότοπο, υποτομέα, ενότητα ή κανονική έκφραση',
     'ur.f2': 'Δικές σας εντολές εκκίνησης, για ξεχωριστό προφίλ ή ιδιωτικό παράθυρο',
     'ur.f3': 'Εικονίδιο στην επάνω γραμμή που ανοίγει όποιον φυλλομετρητή θέλετε',
+    'gw.kind': 'Ο καιρός για το GNOME',
+    'gw.text': 'Δείχνει τη θερμοκρασία στην επάνω γραμμή του GNOME. Πατήστε μια τοποθεσία και ανοίγει ένα παράθυρο όπου βρέχει, χιονίζει ή ξαστερώνει, όπως ακριβώς εκεί.',
+    'gw.f1': 'Έως 12 τοποθεσίες στο μενού της επάνω γραμμής',
+    'gw.f2': 'Οι επόμενες 24 ώρες και 10 ημέρες, ο ήλιος, η σελήνη και η φάση της',
+    'gw.f3': 'Χωρίς δίκτυο δείχνει τα τελευταία γνωστά δεδομένα',
     more: 'Περισσότερα', install: 'Εγκατάσταση', download: 'Λήψη',
     'ff.kind': 'Βοηθητικό πρόγραμμα γραμμής μενού για macOS',
     'ff.text': 'Κάνει το παράθυρο Picture-in-Picture του Firefox να συμπεριφέρεται όπως το παράθυρο του συστήματος στο Safari. Δεν χρειάζεται επέκταση φυλλομετρητή.',

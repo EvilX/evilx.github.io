@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://evilx.github.io/sitemap.xml
 Sitemap: https://evilx.github.io/GeoPhotoLibrary/sitemap.xml
 Sitemap: https://evilx.github.io/urlrouter/sitemap.xml
+Sitemap: https://evilx.github.io/goweather/sitemap.xml
