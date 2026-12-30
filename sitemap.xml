@@ -1,4 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://evilx.github.io/</loc><lastmod>2026-12-04</lastmod></url>
+<!-- Главная и страницы проектов. lastmod — только у главной: дату ставит сборка,
+     а проекты публикуются из своих репозиториев (точные даты — в их sitemap.xml). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://evilx.github.io/</loc><lastmod>2026-12-30</lastmod></url>
+  <url>
+    <loc>https://evilx.github.io/GeoPhotoLibrary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/GeoPhotoLibrary/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/GeoPhotoLibrary/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/GeoPhotoLibrary/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/GeoPhotoLibrary/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/GeoPhotoLibrary/?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/GeoPhotoLibrary/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/GeoPhotoLibrary/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/GeoPhotoLibrary/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/GeoPhotoLibrary/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/GeoPhotoLibrary/?lang=el</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/GeoPhotoLibrary/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/GeoPhotoLibrary/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/GeoPhotoLibrary/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/GeoPhotoLibrary/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/goweather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/goweather/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/goweather/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/goweather/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/goweather/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/goweather/?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/goweather/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/goweather/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/goweather/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/goweather/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/goweather/?lang=el</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/goweather/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/goweather/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/goweather/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/goweather/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/urlrouter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/urlrouter/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/urlrouter/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/urlrouter/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/urlrouter/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/urlrouter/?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/urlrouter/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/urlrouter/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/urlrouter/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/urlrouter/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/urlrouter/?lang=el</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/urlrouter/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/urlrouter/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/urlrouter/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/urlrouter/"/>
+  </url>
 </urlset>
