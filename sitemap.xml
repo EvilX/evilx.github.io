@@ -2,7 +2,30 @@
 <!-- Главная и страницы проектов. lastmod — только у главной: дату ставит сборка,
      а проекты публикуются из своих репозиториев (точные даты — в их sitemap.xml). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://evilx.github.io/</loc><lastmod>2026-12-30</lastmod></url>
+  <url>
+    <loc>https://evilx.github.io/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/?lang=ru</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/"/>
+  </url>
+  <url>
+    <loc>https://evilx.github.io/?lang=el</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evilx.github.io/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://evilx.github.io/?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://evilx.github.io/"/>
+  </url>
   <url>
     <loc>https://evilx.github.io/GeoPhotoLibrary/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://evilx.github.io/GeoPhotoLibrary/"/>
